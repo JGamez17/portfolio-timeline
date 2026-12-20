@@ -65,8 +65,8 @@ export default function ContactPage() {
         <div className="text-[clamp(40px,7vw,72px)] font-medium leading-[1.0] tracking-[-0.02em] text-[#e8e6e0] mb-6 min-h-[1.1em] flex items-center">
           <span>{displayedText}</span>
           <motion.span
-            animate={{ opacity: [1, 0, 1] }}
-            transition={{ duration: 1, repeat: Infinity, ease: "steps(1)" }}
+            animate={{ opacity: [1, 1, 0, 0] }}
+            transition={{ duration: 1, repeat: Infinity, times: [0, 0.5, 0.5, 1], ease: "linear" }}
             className="inline-block w-[3px] h-[0.85em] bg-[#e8e6e0] ml-1 align-middle"
           />
         </div>
