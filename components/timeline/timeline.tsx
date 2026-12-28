@@ -49,6 +49,17 @@ export default function Timeline() {
                 </span>
               ))}
             </div>
+            {event.link && (
+              <a
+                href={event.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`View ${event.title} (opens in a new tab)`}
+                className="inline-block mt-4 text-[11px] tracking-[0.12em] uppercase text-[#888780] hover:text-[#e8e6e0] transition-colors"
+              >
+                View project ↗
+              </a>
+            )}
           </motion.div>
         ))}
       </div>
