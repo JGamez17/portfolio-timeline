@@ -8,7 +8,7 @@ export default function Footer() {
           </span>
         </div>
         <span className="text-[11px] tracking-[0.08em] text-[#444441]">
-          Built with ☕, Next.js, and innovation. © 2025 Jessica Gamez
+          Built with ☕, Next.js, and innovation. © {new Date().getFullYear()} Jessica Gamez
         </span>
       </footer>
     )
