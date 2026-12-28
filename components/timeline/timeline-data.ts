@@ -7,6 +7,7 @@ export interface TimelineEventType {
   skills: string[]
   description: string
   category: "education" | "career" | "achievement"
+  link?: string
 }
 
 export const timelineData: TimelineEventType[] = [
@@ -148,6 +149,7 @@ export const timelineData: TimelineEventType[] = [
     description:
       "Joined a cross-functional product team in a 9-week accelerator to build PlayGuard, an age-rating advisor proof of concept. Partnered with the team’s PM and UX designer, took complete ownership of the build, and led a fast pivot from web app to mobile app.",
     category: "career",
+    link: "https://age-rating-advisor.vercel.app/",
   },
 ]
 
