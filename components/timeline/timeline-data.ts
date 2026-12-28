@@ -33,11 +33,33 @@ export const timelineData: TimelineEventType[] = [
     category: "education",
   },
   {
+    id: "8",
+    year: 2015,
+    title: "Aftercare Clinical Assistant",
+    organization: "CityMD",
+    icon: "🩺",
+    skills: ["eClinicalWorks (EHR)", "SQL", "Software Testing", "Workflow Analysis", "HIPAA Compliance"],
+    description:
+      "Supported physicians and patients through the urgent-care aftercare process: guiding patients on post-visit care, managing patient and insurance calls, and organizing medical data in eClinicalWorks for physician review. Queried patient data with SQL, and tested and evaluated the Par8o follow-up scheduling platform as CityMD prepared to adopt it, while upholding HIPAA compliance.",
+    category: "career",
+  },
+  {
+    id: "9",
+    year: 2018,
+    title: "Epic Office Assistant",
+    organization: "NYU Winthrop Hospital",
+    icon: "🏥",
+    skills: ["Epic (EHR)", "Call Center Operations", "Workflow Design", "KPI Dashboards", "Operations Support"],
+    description:
+      "Assisted management with the daily operations of a newly launched call center for NYU Winthrop's Cardiovascular Medical Associates, supporting its workflows and tracking performance through dashboard metrics and KPIs while working within the Epic EHR.",
+    category: "career",
+  },
+  {
     id: "3",
     year: 2019,
     title: "Technical Specialist",
     organization: "Apple Inc.",
-    icon: "",
+    icon: "🍎",
     skills: [
       "Technical Troubleshooting & Root Cause Analysis",
       "Systematic Debugging & Diagnostics",
@@ -47,7 +69,7 @@ export const timelineData: TimelineEventType[] = [
       "Creative Problem-Solving"
     ],
     description:
-      "Launched my technical career at Apple,inc. rapidly developing expertise in diagnosing and resolving complex hardware and software issues. Mastered the art of deconstructing user-reported problems into actionable technical solutions, laying a foundational skill set for software engineering focused on user empathy, systematic debugging, and delivering robust outcomes.",
+      "Launched my technical career at Apple Inc. rapidly developing expertise in diagnosing and resolving complex hardware and software issues. Mastered the art of deconstructing user-reported problems into actionable technical solutions, laying a foundational skill set for software engineering focused on user empathy, systematic debugging, and delivering robust outcomes.",
     category: "career",
   },
   {
@@ -90,7 +112,7 @@ export const timelineData: TimelineEventType[] = [
     id: "6",
     year: 2023,
     title: "Software Engineer - CoreOS Team",
-    organization: "Apple, Inc.",
+    organization: "Apple Inc.",
     icon: "⚙️",
     skills: [
       "System Architecture & Infrastructure Design",
